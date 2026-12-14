@@ -3,7 +3,7 @@
 Retrieves the 100 nearest neighbours of a query molecule in the Enamine Liquid Stock collection, a set of 2,492,445 screening compounds indexed by Ersilia. Three learned embeddings are searched independently, namely CLAMP for bioactivity, SAND for 3D shape and Mol-JEPA for predicted biological context, and their rankings are fused into one list. Ersilia built the search with LazySim, which indexes each embedding with turbovec 4-bit quantization.
 
 This model was incorporated on 2026-10-27.
-Last packaged on 2026-10-30.
+Last packaged on 2026-12-14.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 100 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `2916`
 - **Environment Size (Mb):** `590`
-- **Image Size (Mb):** `3290.43`
+- **Image Size (Mb):** `2725.98`
 
 **Computational Performance (seconds):**
-- 10 inputs: `31.79`
-- 100 inputs: `35.15`
-- 10000 inputs: `951.26`
+- 10 inputs: `31.4`
+- 100 inputs: `35.51`
+- 10000 inputs: `937.46`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/lazy-sim](https://github.com/ersilia-os/lazy-sim)
